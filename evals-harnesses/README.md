@@ -13,6 +13,7 @@
 | [TruLens](https://www.trulens.org/) | Evaluate and track LLM-based applications using feedback functions and observability | MIT |
 | [LangSmith](https://www.langchain.com/langsmith) | LLM app monitoring, evaluation, and debugging platform by LangChain | Proprietary |
 | [Arize Phoenix](https://phoenix.arize.com/) | Open-source AI observability, LLM tracing, and evaluation tool for production systems | Apache 2.0 |
+| [NeoMundi n8n connector](https://github.com/neomundi-io/n8n-nodes-neomundi) | Replay two recorded agent missions to compare reported usage at matching workflow steps | MIT |
 
 ## Safety & Research Evals
 

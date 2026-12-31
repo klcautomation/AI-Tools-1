@@ -148,12 +148,14 @@ For serious developers and researchers, we maintain **dedicated sub-directories*
 - [Runway ML](https://runwayml.com/) – AI video editing & effects.  
 - [Descript](https://www.descript.com/) – Edit videos by editing text.  
 - [Kaiber](https://www.kaiber.ai/) – Create video animations from text.  
+- [LobbyClip](https://www.lobbyclip.com/) – Turns two photos of friends, couples or pets into short Hotel Lobby-style duo videos; paid generation with a limited trial.  
 - [Crayo](https://www.crayo.ai/) – Social media video generation.  
 - [Supercreator.ai](https://www.supercreator.ai/) – AI for short-form video content.  
 - [Veed.io AI](https://www.veed.io/tools/ai) – Online video editing with AI tools.  
 - [Haiper](https://www.haiper.ai/) – AI-generated cinematic videos.  
 - [Heygen](https://www.heygen.com/) – Talking avatars with face sync.  
 - [CapCut AI](https://www.capcut.com/tools/ai-tools) – Easy AI video editor by ByteDance.  
+- [Vidmoat](https://vidmoat.com/?utm_source=nazmulhasan77-ai-tools&utm_medium=directories-bot&utm_campaign=2026-12-16-pm) – Browser video editor with an AI agent that edits your footage on a real timeline: captions, colour, music, voiceover and AI shots.  
 
 ## 🗣️ Voice, Speech & Audio
 
@@ -194,6 +196,7 @@ For serious developers and researchers, we maintain **dedicated sub-directories*
 - [ClickUp AI](https://clickup.com/ai) – Tasks and content suggestions.  
 - [Timely by Memory](https://timelyapp.com/) – Tracks work automatically.  
 - [Otter.ai](https://otter.ai/) – Real-time meeting transcription.  
+- [ReMynd](https://remyndai.com/) – macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.  
 - [Tactiq](https://tactiq.io/) – Transcribes Google Meet calls.  
 - [Descrybe.ai](https://www.descrybe.ai/) – Summarizes YouTube & articles.  
 - [Bardeen](https://www.bardeen.ai/) – No-code AI task automation.  
@@ -217,7 +220,10 @@ For serious developers and researchers, we maintain **dedicated sub-directories*
 
 ## 📈 Business, Marketing & SEO
 
+- [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) – Claude Code plugin with skills for technical SEO audits, structured data and search visibility.
+- [BulkPublish](https://www.bulkpublish.com) – Social media scheduler with AI captions and an MCP server that lets AI assistants draft, schedule and publish posts to 15 networks.
+- [Improvado AI Agent](https://improvado.io/products/ai-agent) – AI agent for analyzing connected marketing data, visualizing campaign results and scheduling reports.
 - [Surfer SEO](https://surferseo.com/) – Optimize content with SEO focus.  
 - [NameSnack](https://www.namesnack.com/) – AI-generated business names.  
 - [Tidio](https://www.tidio.com/) – AI chatbot for websites.
-
+- [Transformer.gg](https://transformer.gg/?utm_source=github&utm_medium=referral&utm_campaign=backlinks&utm_content=listing) – AI agents can find X creators and manage sponsored posts through MCP.
