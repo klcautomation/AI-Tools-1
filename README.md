@@ -147,6 +147,7 @@ For serious developers and researchers, we maintain **dedicated sub-directories*
 - [Runway ML](https://runwayml.com/) – AI video editing & effects.  
 - [Descript](https://www.descript.com/) – Edit videos by editing text.  
 - [Kaiber](https://www.kaiber.ai/) – Create video animations from text.  
+- [LobbyClip](https://www.lobbyclip.com/) – Turns two photos of friends, couples or pets into short Hotel Lobby-style duo videos; paid generation with a limited trial.  
 - [Crayo](https://www.crayo.ai/) – Social media video generation.  
 - [Supercreator.ai](https://www.supercreator.ai/) – AI for short-form video content.  
 - [Veed.io AI](https://www.veed.io/tools/ai) – Online video editing with AI tools.  
