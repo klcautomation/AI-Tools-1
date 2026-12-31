@@ -26,7 +26,9 @@ MCP is an open standard by Anthropic for securely connecting AI assistants to ex
 | [MCP Puppeteer](https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer) | Browser automation and web scraping |
 | [MCP Slack](https://github.com/modelcontextprotocol/servers/tree/main/src/slack) | Slack workspace messaging and channel history |
 | [Lead Scorer MCP](https://lead-scorer.com/docs/mcp) | OAuth-connected B2B marketing and sales workspace for market monitoring, LinkedIn scheduling, prospect qualification, and opportunity tracking |
-| [Health Vietnam MCP](https://github.com/healthvietnam/healthvietnam.com/tree/main/mcp) | Zero-auth Streamable HTTP Remote MCP (`https://healthvietnam.com/mcp`) exposing 5 read-only medical search, knowledge-graph, and clinical calculation tools (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c), alongside 5 `SKILL.md` skills and a 15-language reference directory |
+
+| [AutoCat MCP](https://github.com/ij8055563-wq/Autocat-mec) | Solana token risk data from free public sources: RugCheck score, risk flags, mint and freeze authority, LP lock, top holder, Token-2022 transfer fee, price and liquidity, plus decoded Solana error fixes; read-only, no wallet or API key |
+| [Health Vietnam MCP](https://github.com/healthvietnam/healthvietnam.com/tree/main/mcp) | Zero-auth Streamable HTTP Remote MCP exposing medical search, knowledge-graph, and clinical calculation tools, alongside SKILL.md skills and multilingual references |
 | [Zipline MCP](https://zipline.fast/docs/mcp) | GitHub Actions runs on Zipline runners: job logs, reruns, cancels, and costs, over Streamable HTTP with GitHub sign-in |
 
 ## Agent Skill & Orchestration Frameworks
