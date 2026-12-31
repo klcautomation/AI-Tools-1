@@ -68,7 +68,7 @@ For serious developers and researchers, we maintain **dedicated sub-directories*
 - [LangChain Tools](https://python.langchain.com/docs/integrations/tools/) – Extensive library of pre-built tools and function-calling wrappers for LLM agents.
 - [AutoGen](https://microsoft.github.io/autogen/) – Microsoft's framework for building multi-agent conversational systems with tool use.
 - [AutoCat MCP](https://github.com/ij8055563-wq/Autocat-mec) – Read-only MCP server that scores Solana token risk from free public data: RugCheck score with its open risk flags, mint and freeze authority, LP lock, top holder, Token-2022 transfer fee, price and liquidity, plus 50 decoded Solana error fixes. No wallet, API key or sign-up.
-- [mcp-web-automation](https://github.com/nazmulhasan77/mcp-web-automation) – TypeScript & Playwright MCP server with 15 tools for live browser automation, web scraping, JSON-driven form filling, photo/signature uploads, PDF export, and cookie sessions, plus `auto-form-fill` & `facebook-post` skills ([Docs](https://nazmulhasan77.github.io/mcp-web-automation/)).
+- [mcp-web-automation](https://github.com/nazmulhasan77/mcp-web-automation) – TypeScript & Playwright MCP server with 40 tools for live browser automation, web scraping, table extraction, form filling, file/Google Drive upload & download, iframe & multi-tab control, network capture, PDF export, and cookie sessions, plus `auto-form-fill` & `facebook-post` skills ([Docs](https://nazmulhasan77.github.io/mcp-web-automation/)).
 
 ## ⚡ Local LLM Run-times & Inference Engines
 
