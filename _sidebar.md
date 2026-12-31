@@ -1,0 +1,11 @@
+- [🏠 Home](/)
+- **Deep-Dive Directories**
+  - [🧪 Evals & Harnesses](/evals-harnesses/)
+  - [🤖 Coding Agents](/coding-agents/)
+  - [🔌 MCP & Skills](/mcp-skills/)
+  - [⚡ Local LLMs](/local-llms/)
+  - [📚 RAG & Vector](/rag-vector/)
+  - [🛠️ Antigravity Skills](/skills/)
+  - [🎯 Fine-Tuning](/fine-tuning/)
+- **Project**
+  - [🤝 Contributing](/CONTRIBUTING.md)
